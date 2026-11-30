@@ -1,5 +1,21 @@
 [
   {
+    "name": "curve-base-lcap-eusd",
+    "pool": "0xba0C274085A078D19C46F2D902698A841cBFb289",
+    "gauge": "0x593451D9202f9c3e6fF7f50a543BF15Ef33a0c0f",
+    "stakedao": true,
+    "tokens": [
+      {
+        "oracleId": "LCAP",
+        "decimals": "1e18"
+      },
+      {
+        "oracleId": "eUSD",
+        "decimals": "1e18"
+      }
+    ]
+  },
+  {
     "name": "curve-base-usdc-scrvusd",
     "pool": "0x5aB01ee6208596f2204B85bDFA39d34c2aDD98F6",
     "gauge": "0x0566c704640de416E3B1747F63efe0C82f4a3dA7",
