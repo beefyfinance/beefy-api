@@ -9,6 +9,7 @@ import { initBoostService } from './api/boosts/getBoosts.ts';
 import { initConfigService } from './api/config/getConfig.ts';
 import { initCowcentratedService } from './api/cowcentrated/index.ts';
 import { initOffchainRewardsService } from './api/offchain-rewards/index.ts';
+import { initPermitService } from './api/permits/service.ts';
 import { initPointsStructureService } from './api/points/getPointsStructures.ts';
 import { initRawConfigService } from './api/raw/getRawConfigs.ts';
 import { initProposalsService } from './api/snapshot/getProposals.ts';
@@ -54,6 +55,7 @@ async function startServices() {
   initTvlService();
   initMooTokenPriceService();
   initTokenService();
+  initPermitService();
   initConfigService();
   initProposalsService();
   initTreasuryService();
