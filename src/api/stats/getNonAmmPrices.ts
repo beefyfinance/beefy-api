@@ -34,7 +34,6 @@ import { getCurveEthereumPrices } from './ethereum/getCurvePrices.ts';
 import { getYieldBasisPrices } from './ethereum/getYieldBasisPrices.ts';
 import getBalancerGnosisPrices from './gnosis/getBalancerGnosisPrices.ts';
 import getGammaLineaPrices from './linea/getGammaPrices.ts';
-import getVelodromeLiskStablePrices from './lisk/getVelodromeLiskStablePrices.ts';
 import getCurvePolygonPrices from './matic/getCurvePrices.ts';
 import getBalancerMonadPrices from './monad/getBalancerMonadPrices.ts';
 import { getCurvanceMonadPrices } from './monad/getCurvanceMonadPrices.ts';
@@ -102,7 +101,6 @@ export const getNonAmmPrices = withTracing(
       getGmxAvalanchePrices(tokenPrices),
       getGmxArbitrumPrices(tokenPrices),
       getVelodromeStablePrices(tokenPrices),
-      getVelodromeLiskStablePrices(tokenPrices),
       getAerodromeStablePrices(tokenPrices),
       getBalancerAvaxPrices(tokenPrices),
       getBalancerBasePrices(tokenPrices),

@@ -11,7 +11,6 @@ import ethereumPools from '../../data/ethereum/beefyCowVaults.json' with { type:
 import gnosisPools from '../../data/gnosis/beefyCowVaults.json' with { type: 'json' };
 import hyperevmPools from '../../data/hyperevm/beefyCowVaults.json' with { type: 'json' };
 import lineaPools from '../../data/linea/beefyCowVaults.json' with { type: 'json' };
-import liskPools from '../../data/lisk/beefyCowVaults.json' with { type: 'json' };
 import mantlePools from '../../data/mantle/beefyCowVaults.json' with { type: 'json' };
 import polygonPools from '../../data/matic/beefyCowVaults.json' with { type: 'json' };
 import megaethPools from '../../data/megaeth/beefyCowVaults.json' with { type: 'json' };
@@ -35,7 +34,6 @@ const chainToClms: Readonly<Record<ApiChain, readonly AnyCowClm[]>> = {
   sei: validateCowClms(seiPools),
   bsc: validateCowClms(bscPools),
   avax: validateCowClms(avaxPools),
-  lisk: validateCowClms(liskPools),
   sonic: validateCowClms(sonicPools),
   berachain: validateCowClms(berachainPools),
   gnosis: validateCowClms(gnosisPools),

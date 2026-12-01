@@ -1576,24 +1576,6 @@ const tokens = {
       secondToken: 'WETH',
     },
   ],
-  lisk: [
-    {
-      type: 'Slipstream',
-      oracleId: 'XVELO',
-      decimalDelta: 1,
-      pool: '0xc2026f3fb6fc51F4EcAE40a88b4509cB6C143ed4',
-      firstToken: 'XVELO',
-      secondToken: 'WETH',
-    },
-    {
-      type: 'UniV3',
-      oracleId: 'LSK',
-      decimalDelta: 1,
-      pool: '0xD501d4E381491F64274Cc65fdec32b47264a2422',
-      firstToken: 'LSK',
-      secondToken: 'WETH',
-    },
-  ],
   sonic: [
     {
       type: 'AlgebraV2',

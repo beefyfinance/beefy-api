@@ -31,7 +31,6 @@ import ooeV2Pools from '../../data/bsc/ooeV2LpPools.json' with { type: 'json' };
 import pancakeBscLpPools from '../../data/bsc/pancakeLpPools.json' with { type: 'json' };
 import kittenswapPools from '../../data/hyperevm/kittenswapLpPools.json' with { type: 'json' };
 import etherexPools from '../../data/linea/etherexVolatilePools.json' with { type: 'json' };
-import velodromeLiskPools from '../../data/lisk/velodromeLiskPools.json' with { type: 'json' };
 import moePools from '../../data/mantle/moeLpPools.json' with { type: 'json' };
 import netswapPools from '../../data/metis/netswapLpPools.json' with { type: 'json' };
 import uniswapMonadPools from '../../data/monad/uniswapLpPools.json' with { type: 'json' };
@@ -59,7 +58,6 @@ const pools = normalizePoolOracleIds([
   ...kittenswapPools,
   ...defivePools,
   ...shadowPools,
-  ...velodromeLiskPools,
   ...moePools,
   ...alienBasePools,
   ...aerodromePools,

@@ -475,7 +475,6 @@ export const blockedTokensByChain: Record<ApiChain, Set<string>> = {
   mantle: new Set([]),
   fraxtal: new Set([]),
   sei: new Set([]),
-  lisk: new Set([]),
   sonic: new Set([]),
   berachain: new Set([]),
   hyperevm: new Set([]),

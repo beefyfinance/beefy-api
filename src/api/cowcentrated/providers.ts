@@ -5,7 +5,6 @@ import { base } from '@beefyfinance/blockchain-addressbook/base';
 import { bsc } from '@beefyfinance/blockchain-addressbook/bsc';
 import { ethereum } from '@beefyfinance/blockchain-addressbook/ethereum';
 import { linea } from '@beefyfinance/blockchain-addressbook/linea';
-import { lisk } from '@beefyfinance/blockchain-addressbook/lisk';
 import { optimism } from '@beefyfinance/blockchain-addressbook/optimism';
 import { robinhood } from '@beefyfinance/blockchain-addressbook/robinhood';
 import { sonic } from '@beefyfinance/blockchain-addressbook/sonic';
@@ -27,7 +26,6 @@ export const providers = {
   velodrome: {
     poolTradingRewardTokens: {
       optimism: [optimism.tokens.VELOV2],
-      lisk: [lisk.tokens.XVELO],
     },
   },
   aero: {

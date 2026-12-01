@@ -476,21 +476,7 @@ export const chainConfigs = makeChainConfigs({
   },
   rootstock: { status: 'disabled' },
   scroll: { status: 'disabled' },
-  lisk: {
-    status: 'eol',
-    name: 'Lisk',
-    rpcs: [
-      'https://rpc.api.lisk.com',
-      'https://lisk.gateway.tenderly.co',
-      'https://lisk.drpc.org',
-      'https://1135.rpc.thirdweb.com',
-    ],
-    explorer: { name: 'Lisk Explorer', url: 'https://blockscout.lisk.com/' },
-    contracts: {
-      multicall3: { address: '0xcA11bde05977b3631167028862bE2a173976CA11' },
-      beefyPriceMulticall: '0x679d78307720CCdDFf572cc56E3C35F9861033Bc',
-    },
-  },
+  lisk: { status: 'disabled' },
   sonic: {
     status: 'eol',
     name: 'Sonic',
