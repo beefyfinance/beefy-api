@@ -1,5 +1,14 @@
 [
   {
+    "name": "morpho-v2-base-re7-venice-ecosystem-usdc",
+    "address": "0xcC4e96a59599A121014CB3351eaAc44020ACeD29",
+    "oracle": "tokens",
+    "oracleId": "USDC",
+    "decimals": "1e6",
+    "v2": true,
+    "skim": true
+  },
+  {
     "name": "morpho-v2-base-clearstar-reactor-usdc",
     "address": "0x116e1A65717A534B73EcB7d4F6543c65DBCd0E46",
     "oracle": "tokens",
