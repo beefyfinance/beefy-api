@@ -17,6 +17,7 @@ import {
   handleOffChainRewardsAll,
   handleOffChainRewardsAllForChain,
 } from './api/offchain-rewards/index.ts';
+import { getChainPermits, getPermits, getTokenPermit } from './api/permits/index.ts';
 import { pointStructures } from './api/points/index.ts';
 import * as price from './api/price/index.ts';
 import * as raw from './api/raw/index.ts';
@@ -112,6 +113,10 @@ router.get('/tokens/native', getNativesFromAllChains);
 router.get('/tokens/:chainId', getChainTokens);
 router.get('/tokens/:chainId/native', getChainNatives);
 router.get('/tokens/:chainId/:tokenId', getChainToken);
+
+router.get('/permits', getPermits);
+router.get('/permits/:chainId', getChainPermits);
+router.get('/permits/:chainId/:address', getTokenPermit);
 
 router.get('/config', getConfigs);
 router.get('/config/:chainId', getChainConfigHandler);

@@ -2,19 +2,17 @@ import {
   type Abi,
   type Address,
   BaseError,
-  CallExecutionError,
   type ContractFunctionArgs,
   type ContractFunctionName,
   type ContractFunctionParameters,
   type ContractFunctionReturnType,
   decodeFunctionResult,
-  ExecutionRevertedError,
   encodeFunctionData,
   getContractError,
   type Hex,
   type PublicClient,
-  RawContractError,
 } from 'viem';
+import { isCallFailure } from '../../rpc/errors.ts';
 
 type ReadMutability = 'pure' | 'view';
 
@@ -40,16 +38,6 @@ export class CallFailedError extends Error {
   constructor(cause: BaseError) {
     super(cause.shortMessage, { cause });
   }
-}
-
-/**
- * Whether the call failed, rather than the rpc request. Within a multicall, a call fails on its own as a
- * RawContractError; when the whole multicall request fails, even as "execution reverted" (e.g. out of gas under the
- * node's eth_call limit), its calls can't be told apart, so that is an rpc failure.
- */
-function isCallFailure(err: BaseError, batched: boolean): boolean {
-  if (!err.walk(e => e instanceof CallExecutionError)) return true;
-  return err.walk(e => e instanceof RawContractError || (!batched && e instanceof ExecutionRevertedError)) !== null;
 }
 
 /**
