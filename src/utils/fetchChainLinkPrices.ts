@@ -195,12 +195,6 @@ const oracles: Oracle[] = [
     heartbeat: 864000,
   },
   {
-    oracleId: 'sfrxUSD',
-    address: '0xCC8DA199b159f25E7782494Df9140d2ce0Fe048B',
-    chain: 'sonic',
-    heartbeat: 864000,
-  },
-  {
     oracleId: 'MON',
     address: '0xBcD78f76005B7515837af6b50c7C52BCf73822fb',
     chain: 'monad',
