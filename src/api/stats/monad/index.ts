@@ -4,7 +4,6 @@ import { getGearboxApys } from '../common/gearbox/getGearboxApys.ts';
 import type { ApyBreakdownResult } from '../common/getApyBreakdownNew.ts';
 import { getMorphoApys } from '../common/morpho/getMorphoApys.ts';
 import { getAaveV3Apys } from './getAaveV3Apys.ts';
-import getBalancerMonadApys from './getBalancerApys.ts';
 import { getBeefyCowMonadApys } from './getBeefyCowMonadApys.ts';
 import { getCurvanceApys } from './getCurvanceApys.ts';
 import { getCurveApys } from './getCurveApys.ts';
@@ -26,7 +25,6 @@ const getApys = [
   getNeverlandApys,
   () => getGearboxApys(ApiChainId.monad, gearboxPoolsData),
   getUniswapApys,
-  getBalancerMonadApys,
 ];
 
 const getMonadApys = async () => {
