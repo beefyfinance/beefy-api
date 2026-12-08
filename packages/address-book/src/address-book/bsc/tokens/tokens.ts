@@ -4925,6 +4925,20 @@ export const tokens = {
     bridge: 'native',
     tags: ['STOCK'],
   },
+  QNTB: {
+    name: 'Quantinuum',
+    symbol: 'QNTB',
+    oracleId: 'QNTB',
+    address: '0xd721c192d612Db77621DF57A9fAb38418033c02E',
+    chainId: 56,
+    decimals: 18,
+    website: 'https://www.bstocks.finance/',
+    description:
+      'Quantinuum issued by bStocks. bStocks are tokenized securities that give you economic exposure to popular US-listed companies with the right to convert to the underlying security on the Binance.com platform subject to applicable laws.',
+    documentation: 'https://www.bstocks.finance/faq',
+    bridge: 'native',
+    tags: ['STOCK'],
+  },
   XAUt: {
     name: 'Tether Gold',
     symbol: 'XAUt',

@@ -2119,6 +2119,14 @@ const tokens = {
     },
     {
       type: 'UniV3',
+      pool: '0xDd5f8b75c6dcBeCb48D4B969765C85E448445EA2',
+      oracleId: 'QNTB',
+      decimalDelta: 1,
+      firstToken: 'QNTB',
+      secondToken: 'USDT',
+    },
+    {
+      type: 'UniV3',
       pool: '0x6a1d40c050289cC8daD85ae2C1ad705222F596D2',
       oracleId: 'MSFTB',
       decimalDelta: 1,

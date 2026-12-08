@@ -1,5 +1,17 @@
 [
   {
+    "address": "0x2D0Aa5D75C61E46CC0EB25B151Fd6F81e621632b",
+    "lpAddress": "0xDd5f8b75c6dcBeCb48D4B969765C85E448445EA2",
+    "tokens": ["0x55d398326f99059fF775485246999027B3197955", "0xd721c192d612Db77621DF57A9fAb38418033c02E"],
+    "tokenOracleIds": ["USDT", "QNTB"],
+    "decimals": [18, 18],
+    "oracleId": "pancake-cow-bsc-usdt-qntb",
+    "rewardPool": {
+      "address": "0x381cACb3CBcD041BA83ef40bee5812506aa5E2f4",
+      "oracleId": "pancake-cow-bsc-usdt-qntb-rp"
+    }
+  },
+  {
     "address": "0x505190b8C0c2a53b9Ab11d16bb2ea0eb6E7689Be",
     "lpAddress": "0x55B89A904C936fba04FbB6BC59891ca9986Cc857",
     "tokens": ["0x38Dd26788Cf2d901E3aBf04efE3007d459d0Fc53", "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c"],
