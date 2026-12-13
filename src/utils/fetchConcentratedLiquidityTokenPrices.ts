@@ -434,8 +434,8 @@ const tokens = {
       oracleId: 'superOETHb',
       decimalDelta: 1,
       pool: '0x6446021F4E396dA3df4235C62537431372195D38',
-      firstToken: 'ETH',
-      secondToken: 'superOETHb',
+      firstToken: 'superOETHb',
+      secondToken: 'ETH',
     },
     {
       type: 'Slipstream',
