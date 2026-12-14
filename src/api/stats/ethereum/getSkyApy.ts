@@ -3,10 +3,16 @@ import { getRewardPoolApys } from '../common/getRewardPoolApys.ts';
 
 const pools = [
   {
-    name: 'sky-staking',
+    name: 'sky-staking-sky',
     rewardPool: '0xB44C2Fb4181D7Cb06bdFf34A46FdFe4a259B40Fc',
     stakingToken: 'SKY',
     reward: 'SKY',
+  },
+  {
+    name: 'sky-staking-usds',
+    rewardPool: '0x38E4254bD82ED5Ee97CD1C4278FAae748d998865',
+    stakingToken: 'SKY',
+    reward: 'USDS',
   },
   {
     name: 'sky-usds-spk',
@@ -23,7 +29,7 @@ const pools = [
 ];
 
 export const getSkyApy = async () => {
-  const res = await Promise.all(
+  let res = await Promise.all(
     pools.map(p =>
       getRewardPoolApys({
         pools: [
@@ -44,6 +50,22 @@ export const getSkyApy = async () => {
       })
     )
   );
+
+  const skyStaking = 'sky-staking';
+  const maxSkyStaking = { apys: { [skyStaking]: 0 }, apyBreakdowns: { [skyStaking]: {} } };
+  res.forEach(r => {
+    const id = Object.keys(r.apys)[0];
+    if (id.startsWith(skyStaking)) {
+      if (r.apys[id] > maxSkyStaking.apys[skyStaking]) {
+        maxSkyStaking.apys[skyStaking] = r.apys[id];
+        maxSkyStaking.apyBreakdowns[skyStaking] = r.apyBreakdowns[id];
+      }
+    }
+  });
+
+  res = res.filter(r => !Object.keys(r.apys)[0].startsWith(skyStaking));
+  // @ts-ignore
+  res.push(maxSkyStaking);
 
   const apys = Object.fromEntries(res.map(r => [Object.keys(r.apys)[0], Object.values(r.apys)[0]]));
   const apyBreakdowns = Object.fromEntries(
