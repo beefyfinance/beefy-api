@@ -195,7 +195,7 @@
     "lp1": {
       "address": "0x7Ba6F01772924a82D9626c126347A28299E98c98",
       "oracle": "tokens",
-      "oracleId": "msETH",
+      "oracleId": "basemsETH",
       "decimals": "1e18"
     }
   },
