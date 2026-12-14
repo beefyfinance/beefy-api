@@ -13,6 +13,7 @@ import { isValidPrice } from './prices.ts';
 import { contextAllSettled, isContextResultRejected } from './promise.ts';
 import { withTracing } from './tracing.ts';
 import arbitrumCurvePools from '../data/arbitrum/curvePools.json' with { type: 'json' };
+import baseCurvePools from '../data/base/curvePools.json' with { type: 'json' };
 import ethereumConvexPools from '../data/ethereum/convexPools.json' with { type: 'json' };
 import ethereumFxPools from '../data/ethereum/fxPools.json' with { type: 'json' };
 import fraxtalCurvePools from '../data/fraxtal/curvePools.json' with { type: 'json' };
@@ -77,6 +78,7 @@ const tokens = {
   optimism: toCurveTokens(ApiChainId.optimism, optimismCurvePools),
   fraxtal: toCurveTokens(ApiChainId.fraxtal, fraxtalCurvePools).slice().reverse(),
   monad: toCurveTokens(ApiChainId.monad, monadCurvePools).slice().reverse(),
+  base: toCurveTokens(ApiChainId.base, baseCurvePools).slice().reverse(),
   arbitrum: [
     ...toCurveTokens(ApiChainId.arbitrum, arbitrumCurvePools),
     {

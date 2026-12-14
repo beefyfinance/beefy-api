@@ -431,14 +431,6 @@ const tokens = {
     },
     {
       type: 'Slipstream',
-      oracleId: 'superOETHb',
-      decimalDelta: 1,
-      pool: '0x6446021F4E396dA3df4235C62537431372195D38',
-      firstToken: 'ETH',
-      secondToken: 'superOETHb',
-    },
-    {
-      type: 'Slipstream',
       oracleId: 'HarryPotterObamaSonic10Inu',
       decimalDelta: 1e-10,
       pool: '0xfD22D75b2FB405EE185155D57B0277b9DB2F8E29',

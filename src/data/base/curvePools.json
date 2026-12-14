@@ -34,6 +34,7 @@
     "name": "curve-base-superoethb",
     "pool": "0x302A94E3C28c290EAF2a4605FC52e11Eb915f378",
     "gauge": "0x9da8420dbEEBDFc4902B356017610259ef7eeDD8",
+    "getDy": ["v1", 1, 0],
     "tokens": [
       {
         "oracleId": "WETH",
