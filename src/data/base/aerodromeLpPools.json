@@ -515,7 +515,7 @@
     "lp1": {
       "address": "0x7431aDa8a591C955a994a21710752EF9b882b8e3",
       "oracle": "tokens",
-      "oracleId": "MOR",
+      "oracleId": "basMOR",
       "decimals": "1e18"
     }
   },
