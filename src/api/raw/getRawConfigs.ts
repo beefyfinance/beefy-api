@@ -38,9 +38,9 @@ export function getAllRawBoosts() {
   return RawChains.flatMap(chain => getRawBoosts(chain));
 }
 
-async function updateDisabledChains() {
+async function updateDisabledChains(chains: RawChain[] = disabledChains) {
   const start = Date.now();
-  const results = await contextAllSettled(disabledChains, chain =>
+  const results = await contextAllSettled(chains, chain =>
     withTimeout(Promise.all([fetchAppVaults(chain), fetchAppPromos(chain)]), TIMEOUT)
   );
   const rejected = results.filter(isContextResultRejected);
@@ -50,7 +50,11 @@ async function updateDisabledChains() {
     'updated disabled chain configs'
   );
 
-  setTimeout(updateDisabledChains, rejected.length ? RETRY_INTERVAL : REFRESH_INTERVAL);
+  // A failed chain should not shorten the daily refresh interval of its peers.
+  const failed = rejected.map(result => result.context);
+  const successful = chains.filter(chain => !failed.includes(chain));
+  if (failed.length) setTimeout(() => updateDisabledChains(failed), RETRY_INTERVAL);
+  if (successful.length) setTimeout(() => updateDisabledChains(successful), REFRESH_INTERVAL);
 }
 
 export async function initRawConfigService() {
