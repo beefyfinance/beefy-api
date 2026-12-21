@@ -4207,4 +4207,17 @@ export const tokens = {
     documentation: 'https://docs.injective.network/',
     bridge: 'layer-zero',
   },
+  GEN: {
+    name: 'GenLayer',
+    symbol: 'GEN',
+    oracleId: 'bGEN',
+    address: '0xDcDd3A0425770Fea7f4D90FD8810e08FDe6b2CA9',
+    chainId: 8453,
+    decimals: 18,
+    website: 'https://genlayer.com/',
+    description:
+      'GenLayer is a blockchain where Intelligent Contracts can call large language models, process natural language and access live web data. GEN is its native token.',
+    documentation: 'https://docs.genlayer.com/',
+    bridge: 'base-canonical',
+  },
 } as const satisfies Record<string, Token>;
