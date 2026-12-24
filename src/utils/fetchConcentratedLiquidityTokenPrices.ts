@@ -375,6 +375,14 @@ const tokens = {
   base: [
     {
       type: 'Slipstream',
+      oracleId: 'bGEN',
+      decimalDelta: 1e-12,
+      pool: '0x4760B87BD7d5bABEAb498987b94541f00Ce8F04d',
+      firstToken: 'bGEN',
+      secondToken: 'USDC',
+    },
+    {
+      type: 'Slipstream',
       oracleId: 'bINJ',
       decimalDelta: 1e-12,
       pool: '0x4AaA3B7e83d3A85237e7E32EBa7e723F59e83F88',
